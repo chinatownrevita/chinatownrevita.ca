@@ -321,22 +321,25 @@
 </div>
 
 <style>
-  .lt {
-    --lt-bg: transparent;
-    --lt-btn-bg: #ffffff;
-    --lt-btn-text: #1a1a1a;
-    --lt-btn-border: #1a1a1a;
-    --lt-btn-hover: #f2f2f2;
-    --lt-text: #1a1a1a;
-    --lt-accent: #c8102e;           /* change to your brand colour */
-    max-width: 680px;
-    margin: 0 auto;
-    padding: 24px 16px 40px;
-    text-align: center;
-    font-family: inherit;
-    color: var(--lt-text);
-    background: var(--lt-bg);
-  }
+.lt {
+  --lt-bg: transparent;
+  --lt-text: #ffffff;              /* name, group headings, social icons */
+  --lt-accent: #ff6b81;            /* icon hover + focus ring; lighter so it reads on black */
+
+  /* Buttons: white pills that pop on a dark background */
+  --lt-btn-bg: #ffffff;
+  --lt-btn-text: #111111;
+  --lt-btn-border: #ffffff;
+  --lt-btn-hover: #f0f0f0;
+
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+  text-align: center;
+  font-family: inherit;
+  color: var(--lt-text);
+  background: var(--lt-bg);
+}
   .lt-avatar {
     width: 96px; height: 96px; border-radius: 50%;
     object-fit: cover; display: block; margin: 0 auto 12px;
