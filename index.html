@@ -315,8 +315,33 @@
   <div class="wrap">
     <h2 class="section-title">Links</h2>
     <p>
-      <iframe src="https://linktr.ee/yegchinatownrevita"></iframe>
-    </p>
+<ul id="links"></ul>
+<script>
+fetch("https://revita-links.accounts-04a.workers.dev/")
+  .then(r => r.json())
+  .then(({ links }) => {
+    const ul = document.getElementById("links");
+    let lastGroup = null;
+    for (const l of links) {
+      if (l.group !== lastGroup && l.group) {
+        const h = document.createElement("h3");
+        h.textContent = l.group;
+        ul.appendChild(h);
+      }
+      lastGroup = l.group;
+      const li = document.createElement("li");
+      const a = document.createElement("a");
+      a.href = l.url;
+      a.textContent = l.title;
+      a.rel = "noopener";
+      a.target = "_blank";
+      li.appendChild(a);
+      ul.appendChild(li);
+    }
+  })
+  .catch(() => { /* optionally show a fallback link to linktr.ee */ });
+</script>
+  </p>
   </div>
 </section>
     
