@@ -17,6 +17,10 @@
       "assets/cleanups/11.jpg","assets/cleanups/12.jpg","assets/cleanups/13.jpg","assets/cleanups/14.jpg","assets/cleanups/15.jpg",
       "assets/cleanups/16.jpg","assets/cleanups/17.jpg","assets/cleanups/18.jpg","assets/cleanups/19.jpg","assets/cleanups/20.jpg"
     ],
+    "bakery": [
+      "assets/bakery/01.jpg","assets/bakery/02.jpg","assets/bakery/03.jpg","assets/bakery/04.jpg","assets/bakery/05.jpg",
+      "assets/bakery/06.jpg","assets/bakery/07.jpg","assets/bakery/08.jpg","assets/bakery/09.jpg","assets/bakery/10.jpg"
+    ],
     "mahjong": [
       "assets/mahjong/01.jpg","assets/mahjong/02.jpg","assets/mahjong/03.jpg","assets/mahjong/04.jpg","assets/mahjong/05.jpg",
       "assets/mahjong/06.jpg","assets/mahjong/07.jpg","assets/mahjong/08.jpg","assets/mahjong/09.jpg","assets/mahjong/10.jpg",
